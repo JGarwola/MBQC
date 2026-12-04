@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "MBQC on the 3D RHG cluster state: fault-tolerant gates under GKP noise"
+type: software
+license: MIT
+repository-code: "https://github.com/JGarwola/MBQC"
+authors:
+  - family-names: Garwola
+    given-names: Jakub
+    affiliation: "University of Toronto"
+  - family-names: Zou
+    given-names: Xiang
+    affiliation: "University of Toronto"
+keywords:
+  - measurement-based quantum computation
+  - fault tolerance
+  - GKP qubits
+  - RHG cluster state
+  - photonic quantum computing
+preferred-citation:
+  type: article
+  title: "From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing"
+  year: 2026
+  status: preprint
+  authors:
+    - family-names: Garwola
+      given-names: Jakub
+    - family-names: Zou
+      given-names: Xiang
+    - family-names: Zhang
+      given-names: Yuxuan
+    - family-names: Segal
+      given-names: Dvira
