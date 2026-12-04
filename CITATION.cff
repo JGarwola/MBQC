@@ -5,12 +5,12 @@ type: software
 license: MIT
 repository-code: "https://github.com/JGarwola/MBQC"
 authors:
-  - family-names: Garwola
+  - family-names: Garwoła
     given-names: Jakub
-    affiliation: "University of Toronto"
+    affiliation: "Department of Physics and Centre for Quantum Information and Quantum Control, University of Toronto, 60 Saint George St., Toronto, Ontario, M5S 1A7, Canada"
   - family-names: Zou
     given-names: Xiang
-    affiliation: "University of Toronto"
+    affiliation: "Department of Physics and Centre for Quantum Information and Quantum Control, University of Toronto, 60 Saint George St., Toronto, Ontario, M5S 1A7, Canada"
 keywords:
   - measurement-based quantum computation
   - fault tolerance
@@ -23,10 +23,12 @@ preferred-citation:
   year: 2026
   status: preprint
   authors:
-    - family-names: Garwola
+    - family-names: Garwoła
       given-names: Jakub
+      affiliation: "Department of Physics and Centre for Quantum Information and Quantum Control, University of Toronto, 60 Saint George St., Toronto, Ontario, M5S 1A7, Canada"
     - family-names: Zou
       given-names: Xiang
+      affiliation: "Department of Physics and Centre for Quantum Information and Quantum Control, University of Toronto, 60 Saint George St., Toronto, Ontario, M5S 1A7, Canada"
     - family-names: Zhang
       given-names: Yuxuan
     - family-names: Segal
