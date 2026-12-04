@@ -48,3 +48,7 @@ python3 figures/scripts/make_gate_geometry_lattice.py
 Set `MBQC_PAPER_FIG=<folder>` to send the paper figures somewhere else, for
 example for a test run. The benchmarks are described in
 [sweeps/README.md](sweeps/README.md).
+
+## License
+
+MIT, copyright (c) 2026 Jakub Garwola and Xiang Zou. See [LICENSE](LICENSE).
