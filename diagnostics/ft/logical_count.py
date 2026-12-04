@@ -6,14 +6,18 @@ the (at most two) checks it lights, or between its check and the boundary.
 A logical error that lights no check is a path from the boundary to the
 boundary that flips a scored readout an odd number of times. A breadth-first
 search over (check, readout parity) counts all such paths of minimum length,
-with parallel edges counted separately. Reported per scored qubit: the
+with parallel edges counted separately. Both ends of a path lie on the one
+boundary node, so the search finds each path once from each end, and the
+counts are halved. Reported per scored qubit: the
 minimum weight w (it equals the exact graphlike distance when the minimum
 logical touches the boundary), the number of weight-w logicals, their
 leading-order failure probability (sum over them of the product of the
 flip probabilities at sigma_0), and where their edges sit (share of edge
 uses per z, x and y). Logicals that are closed loops (no boundary) and
 measurements in three or more checks are not counted; their numbers are
-printed.
+printed. Also reported: the logicals that flip at least one scored readout
+(which fail a joint readout), their minimum weight, number and probability,
+split by which readouts they flip.
 
 Usage: python diagnostics/ft/logical_count.py --case cnot --basis Z --d 6 --p 0.075
 """
@@ -73,15 +77,16 @@ def edges(D, sig, scored):
     return E, hyper, w1
 
 
-def count(E, bit):
-    """Minimum boundary-to-boundary weight flipping ``bit``, the number of
-    such paths, their summed probability, and per-edge use counts."""
+def _search(E, mask):
+    """Breadth-first search over (check, readout parities under ``mask``)
+    from the boundary. Returns the adjacency, distances, numbers and summed
+    probabilities of shortest walks, and the visiting order."""
     adj = defaultdict(list)
     for k, (u, v, o, p, q) in enumerate(E):
-        f = (o >> bit) & 1
+        f = o & mask
         adj[u].append((v, f, k))
         adj[v].append((u, f, k))
-    start, goal = ("B", 0), ("B", 1)
+    start = ("B", 0)
     dist, num, prob = {start: 0}, {start: 1}, {start: 1.0}
     order, dq = [start], deque([start])
     while dq:
@@ -99,6 +104,18 @@ def count(E, bit):
             if dist[t] == dist[s] + 1:
                 num[t] += num[s]
                 prob[t] += prob[s] * p
+    return adj, dist, num, prob, order
+
+
+# Both ends of a logical lie on the one boundary node, so the search finds
+# every logical twice, once from each end. The counts and probabilities
+# below are halved for that.
+
+def count(E, bit):
+    """Minimum boundary-to-boundary weight flipping ``bit``, the number of
+    such logicals, their summed probability, and per-edge use counts."""
+    adj, dist, num, prob, order = _search(E, 1 << bit)
+    start, goal = ("B", 0), ("B", 1 << bit)
     if goal not in dist:
         return None
     # backward pass: number of shortest continuations to the goal, for edge use
@@ -112,7 +129,25 @@ def count(E, bit):
             if t in back and dist.get(t) == dist[s] + 1:
                 back[s] = back.get(s, 0) + back[t]
                 use[k] += num[s] * back[t]
-    return dist[goal], num[goal], prob[goal], use
+    return dist[goal], num[goal] // 2, prob[goal] / 2, use
+
+
+def joint(E, bits):
+    """Logicals that flip at least one of the readouts ``bits``, which is
+    what fails a joint readout. Returns the minimum weight w over all of
+    them, their number and summed probability at weight w, and the number
+    at weight w for each nonzero flip pattern (a tuple of 0/1 per bit)."""
+    mask = sum(1 << b for b in bits)
+    _, dist, num, prob, _ = _search(E, mask)
+    hits = {par: dist[("B", par)] for par in range(1, mask + 1)
+            if par & mask == par and ("B", par) in dist}
+    if not hits:
+        return None
+    w = min(hits.values())
+    patt = {tuple((par >> b) & 1 for b in bits): num[("B", par)] // 2
+            for par, dv in hits.items() if dv == w}
+    pr = sum(prob[("B", par)] / 2 for par, dv in hits.items() if dv == w)
+    return w, sum(patt.values()), pr, patt
 
 
 def most_likely(E, bit):
@@ -188,3 +223,11 @@ if __name__ == "__main__":
                    for k in path]
             print(f"    most likely logical: probability {pml:.3e}, {len(path)} flips "
                   f"(x, y, z, p): {pts}", flush=True)
+    r = joint(E, (0, 1))
+    if r is None:
+        print("  joint: no boundary-to-boundary logical", flush=True)
+    else:
+        w, n, pr, patt = r
+        print(f"  joint (q0 or q1 flipped): min weight {w}, {n} logicals, leading-order "
+              f"probability {pr:.3e}; by flip pattern (q0, q1): "
+              + ", ".join(f"{k}: {v}" for k, v in sorted(patt.items())), flush=True)

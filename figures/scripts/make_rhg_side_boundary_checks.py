@@ -412,7 +412,7 @@ handles = [
     Patch(facecolor=DRED, alpha=0.25, label="dual (F) defect tube"),
     Patch(facecolor="0.35", alpha=0.3, label="primal (V) defect tube"),
     Line2D([0], [0], color=PRIMAL, marker="x", lw=0, ms=7, mew=2,
-           label="removed (Z-measured) qubit"),
+           label="defect qubit (removed from graph)"),
 ]
 fig.legend(handles=handles, loc="lower center", ncol=4, fontsize=8.4,
            frameon=False, bbox_to_anchor=(0.5, 0.0), columnspacing=1.0,

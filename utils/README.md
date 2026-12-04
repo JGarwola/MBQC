@@ -12,8 +12,11 @@ Raussendorf–Harrington–Goyal (RHG) 3D cluster state. Logical qubits are
 **pairs of defect tubes** ("holes" where stabilizers go unchecked) running
 along the z-axis (z = simulated time; one logical gate = one or more
 z-layers). Logical gates are **geometry**: braiding, opening/closing, or
-dislocating the tubes. Every physical qubit is measured (bulk in X, defect
-tubes in Z, input/output layers in the chosen logical basis); measurement
+dislocating the tubes. The defect-tube qubits are removed from the graph
+before the CZ gates are applied, so they are never entangled or measured.
+Without noise this is the same as measuring them in Z, and it also removes
+their CZ and readout noise. Every other physical qubit is measured (bulk in
+X, input/output layers in the chosen logical basis); measurement
 randomness is handled classically by **Pauli-frame tracking** (no
 conditional gates in the circuit), and physical errors are corrected by
 **minimum-weight matching** (PyMatching) on the cube-stabilizer syndromes.
@@ -52,7 +55,7 @@ Geometry conventions (used *everywhere*):
         │       (defect tubes removed / dislocations built; uses
         │        dislocation_lattice for Hadamard_dislocation & mixed CNOT)
         ├─ 2. circuit_builder.get_measurement_pattern_from_MBQC_model
-        │       (X bulk, Z tubes, logical bases on input/output planes)
+        │       (X bulk, Z on defect sites left in G, logical bases on I/O planes)
         ├─ 3. circuit_builder.build_circuit_3d_with_frame_tracking → Qiskit circuit
         ├─ 4. noise_model  (measurement / depolarizing / physical GKP:
         │       per-qubit error rates from the CV covariance)

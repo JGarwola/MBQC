@@ -77,7 +77,7 @@ Panel (c): the reglued, bounded dislocation, drawn in the gauge where the
   (yellow) primal cell coincides EXACTLY with an ambient dual cell
   (red dashed cube, the panel-(a) dual-cell style), and one of the
   block's edge qubits is ringed (purple) where it is identified with an
-  ambient face site. A Z-measured defect line that crosses W once
+  ambient face site. A defect line that crosses W once
   (front, thick) enters primal (black) and continues on an ambient dual
   (half-integer) column (red), and -- having lost one qubit plane to
   the merge -- ends half a time step before the line in the untouched
@@ -490,7 +490,7 @@ def panel_reglued(ax):
          "cell $=$ an\nambient dual cell (dashed); its ringed edge qubit\n"
          "$=$ an ambient face qubit, a membrane qubit (green)", DRED,
          fs=7.6, ha="center")
-    # ---- the two Z-measured defect lines (ref. Fig. 5 thick lines) ----
+    # ---- the two defect lines (removed from the graph) (ref. Fig. 5 thick lines) ----
     # line 1 (front, x=2, y=0): crosses W once -> primal in, DUAL out; the
     # displaced continuation of the column starts ON the merged plane
     seg_draw(ax, np.array([[2, 0, 0], [2, 0, 1], [1.5, -0.5, zW]]), PRIMAL,
@@ -543,7 +543,7 @@ handles = [
     Line2D([0], [0], color=PURPLE, lw=2.2, ls=(0, (3, 1.6)),
            label="dislocation core"),
     Patch(facecolor=YELLOW, alpha=0.3, label="displaced cell"),
-    Line2D([0], [0], color=PRIMAL, lw=3.4, label="$Z$-measured defect line"),
+    Line2D([0], [0], color=PRIMAL, lw=3.4, label="defect line (removed from graph)"),
 ]
 fig.legend(handles=handles, loc="lower center", ncol=5, fontsize=8.8,
            frameon=False, bbox_to_anchor=(0.5, 0.0), columnspacing=1.1,

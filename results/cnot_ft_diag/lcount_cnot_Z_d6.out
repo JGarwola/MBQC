@@ -1,12 +1,12 @@
-python3 diagnostics/ft/logical_count.py --case cnot --basis Z --d 6 --p 0.075
 cnot Z->Z d=6 sig=0.075 (16x10x31): 32176 edges, 0 hyperedges skipped, 0 check-free readout flips
-  q0: min weight 3, 4 logicals, leading-order probability 4.660e-07
+  q0: min weight 3, 2 logicals, leading-order probability 2.330e-07
     edge use over z: 3:0.50, 25:0.50
     edge use over x: 4:0.33, 5:0.67
     edge use over y: 7:1.00
     most likely logical: probability 1.921e-07, 3 flips (x, y, z, p): [(4.5, 7.0, 3.5, 0.0054), (5.0, 7.5, 3.5, 0.0067), (5.5, 7.0, 3.5, 0.0054)]
-  q1: min weight 3, 4 logicals, leading-order probability 5.593e-07
+  q1: min weight 3, 2 logicals, leading-order probability 2.796e-07
     edge use over z: 3:0.50, 15:0.50
     edge use over x: 4:0.17, 5:0.33, 10:0.17, 11:0.33
     edge use over y: 7:1.00
     most likely logical: probability 1.921e-07, 3 flips (x, y, z, p): [(4.5, 7.0, 3.5, 0.0054), (5.0, 7.5, 3.5, 0.0067), (5.5, 7.0, 3.5, 0.0054)]
+  joint (q0 or q1 flipped): min weight 3, 3 logicals, leading-order probability 3.205e-07; by flip pattern (q0, q1): (0, 1): 1, (1, 0): 1, (1, 1): 1

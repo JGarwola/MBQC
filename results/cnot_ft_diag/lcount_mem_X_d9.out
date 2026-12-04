@@ -1,12 +1,12 @@
-python3 diagnostics/ft/logical_count.py --case mem --basis X --d 9 --p 0.075
 mem X->X d=9 sig=0.075 (16x11x31): 35709 edges, 0 hyperedges skipped, 0 check-free readout flips
-  q0: min weight 3, 64 logicals, leading-order probability 8.271e-05
+  q0: min weight 3, 32 logicals, leading-order probability 4.136e-05
     edge use over z: 0:0.03, 1:0.03, 2:0.03, 3:0.03, 4:0.03, 5:0.03, 6:0.03, 7:0.03, 8:0.03, 9:0.03, 10:0.03, 11:0.03, 12:0.03, 13:0.03, 14:0.03, 15:0.03, 16:0.03, 17:0.03, 18:0.03, 19:0.03, 20:0.03, 21:0.03, 22:0.03, 23:0.03, 24:0.03, 25:0.03, 26:0.03, 27:0.03, 28:0.03, 29:0.03, 30:0.03, 31:0.03
     edge use over x: 5:1.00
     edge use over y: 5:0.33, 6:0.33, 7:0.33
     most likely logical: probability 1.909e-06, 3 flips (x, y, z, p): [(5.0, 5.5, 13.0, 0.0124), (5.0, 6.5, 13.0, 0.0124), (5.0, 7.5, 13.0, 0.0124)]
-  q1: min weight 3, 64 logicals, leading-order probability 8.281e-05
+  q1: min weight 3, 32 logicals, leading-order probability 4.141e-05
     edge use over z: 0:0.03, 1:0.03, 2:0.03, 3:0.03, 4:0.03, 5:0.03, 6:0.03, 7:0.03, 8:0.03, 9:0.03, 10:0.03, 11:0.03, 12:0.03, 13:0.03, 14:0.03, 15:0.03, 16:0.03, 17:0.03, 18:0.03, 19:0.03, 20:0.03, 21:0.03, 22:0.03, 23:0.03, 24:0.03, 25:0.03, 26:0.03, 27:0.03, 28:0.03, 29:0.03, 30:0.03, 31:0.03
     edge use over x: 11:1.00
     edge use over y: 5:0.33, 6:0.33, 7:0.33
     most likely logical: probability 1.909e-06, 3 flips (x, y, z, p): [(11.0, 5.5, 10.0, 0.0124), (11.0, 6.5, 10.0, 0.0124), (11.0, 7.5, 10.0, 0.0124)]
+  joint (q0 or q1 flipped): min weight 3, 64 logicals, leading-order probability 8.276e-05; by flip pattern (q0, q1): (0, 1): 32, (1, 0): 32
