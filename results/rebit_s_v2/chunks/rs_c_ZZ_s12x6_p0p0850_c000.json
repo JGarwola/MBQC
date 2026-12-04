@@ -1,0 +1,20 @@
+{
+ "case": "c_ZZ",
+ "kind": "ctrl",
+ "s1": 12,
+ "s2": 6,
+ "sig_0": 0.085,
+ "chunk": 0,
+ "successes": 228,
+ "shots": 250,
+ "err_q0": 13,
+ "err_q1": 10,
+ "in": "Z",
+ "out": "Z",
+ "warnings": 0,
+ "elapsed_s": 33.6,
+ "noise_type": "physical",
+ "noise_model": "v2",
+ "sampling": "correlated",
+ "code_hash": "ccadbc90c7f4"
+}

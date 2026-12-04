@@ -1,0 +1,33 @@
+{
+  "case": "cnot",
+  "basis": "Z",
+  "d": 12,
+  "sig_0": 0.0875,
+  "shots": 1000,
+  "s1": 16,
+  "s2": 13,
+  "n_layers": 31,
+  "pad": [
+    2,
+    1
+  ],
+  "top": 0,
+  "braid": {
+    "delta": 1.5,
+    "south_extra": 0,
+    "pre": 3,
+    "post": 4,
+    "width": 5
+  },
+  "n00": 280,
+  "n01": 234,
+  "n10": 282,
+  "n11": 204,
+  "surface_flags": [],
+  "elapsed_s": 115.02555680274963,
+  "chunk": 0,
+  "noise_model": "v2",
+  "sampling": "correlated",
+  "code_hash": "ecb6bd82fc29",
+  "max_rss_mb": 8424.55078125
+}

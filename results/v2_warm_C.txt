@@ -1,0 +1,10 @@
+python3 sweeps/warm_stim_cache.py cnot 15
+python3 sweeps/warm_stim_cache.py hbs 15 HH XX
+python3 sweeps/warm_stim_cache.py mem 15 11 X
+python3 sweeps/warm_stim_cache.py mem 15 10 X
+python3 sweeps/warm_stim_cache.py hbs 15 H XZ
+python3 sweeps/warm_stim_cache.py hbs 15 H ZX
+python3 sweeps/warm_stim_cache.py mem 15 7 Z
+python3 sweeps/warm_stim_cache.py mem 15 7 X
+python3 sweeps/warm_stim_cache.py sq X 15
+python3 sweeps/warm_stim_cache.py sq Z 15

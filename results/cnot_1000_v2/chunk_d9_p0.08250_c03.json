@@ -1,0 +1,15 @@
+{
+  "d": 9,
+  "sig_0": 0.0825,
+  "shots": 250,
+  "n_layers": 10,
+  "n00": 232,
+  "n01": 2,
+  "n10": 3,
+  "n11": 13,
+  "elapsed_s": 36.715553283691406,
+  "chunk": 3,
+  "noise_model": "v2",
+  "sampling": "correlated",
+  "code_hash": "ccadbc90c7f4"
+}

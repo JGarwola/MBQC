@@ -1,0 +1,44 @@
+python3 sweeps/warm_stim_cache.py cnot 12
+python3 sweeps/warm_stim_cache.py mem 12 20 X
+python3 sweeps/warm_stim_cache.py mem 12 18 X
+python3 sweeps/warm_stim_cache.py mem 12 16 X
+python3 sweeps/warm_stim_cache.py hbs 12 HH XX
+python3 sweeps/warm_stim_cache.py mem 12 14 X
+python3 sweeps/warm_stim_cache.py mem 12 12 X
+python3 sweeps/warm_stim_cache.py mem 12 11 X
+python3 sweeps/warm_stim_cache.py mem 12 10 X
+python3 sweeps/warm_stim_cache.py hbs 12 H XZ
+python3 sweeps/warm_stim_cache.py hbs 12 H ZX
+python3 sweeps/warm_stim_cache.py mem 12 8 X
+python3 sweeps/warm_stim_cache.py mem 12 7 Z
+python3 sweeps/warm_stim_cache.py mem 12 7 X
+python3 sweeps/warm_stim_cache.py mem 12 6 X
+python3 sweeps/warm_stim_cache.py mem 12 4 X
+python3 sweeps/warm_stim_cache.py srebit dA_arch
+python3 sweeps/warm_stim_cache.py srebit dB_arch
+python3 sweeps/warm_stim_cache.py sctrl c_XX
+python3 sweeps/warm_stim_cache.py sctrl c_ZZ
+python3 sweeps/warm_stim_cache.py cnot 9
+python3 sweeps/warm_stim_cache.py sq X 12
+python3 sweeps/warm_stim_cache.py sq Z 12
+python3 sweeps/warm_stim_cache.py hbs 9 HH XX
+python3 sweeps/warm_stim_cache.py mem 9 11 X
+python3 sweeps/warm_stim_cache.py mem 9 10 X
+python3 sweeps/warm_stim_cache.py hbs 9 H XZ
+python3 sweeps/warm_stim_cache.py hbs 9 H ZX
+python3 sweeps/warm_stim_cache.py mem 9 7 Z
+python3 sweeps/warm_stim_cache.py mem 9 7 X
+python3 sweeps/warm_stim_cache.py mem 9 6 X
+python3 sweeps/warm_stim_cache.py sq X 9
+python3 sweeps/warm_stim_cache.py sq Z 9
+python3 sweeps/warm_stim_cache.py cnot 6
+python3 sweeps/warm_stim_cache.py hbs 6 HH XX
+python3 sweeps/warm_stim_cache.py mem 6 11 X
+python3 sweeps/warm_stim_cache.py mem 6 10 X
+python3 sweeps/warm_stim_cache.py hbs 6 H XZ
+python3 sweeps/warm_stim_cache.py hbs 6 H ZX
+python3 sweeps/warm_stim_cache.py mem 6 7 Z
+python3 sweeps/warm_stim_cache.py mem 6 7 X
+python3 sweeps/warm_stim_cache.py mem 6 4 X
+python3 sweeps/warm_stim_cache.py sq X 6
+python3 sweeps/warm_stim_cache.py sq Z 6

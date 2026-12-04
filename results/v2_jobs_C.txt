@@ -1,0 +1,1468 @@
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 0 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 0 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 0 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 0 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 0 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/sq_gate_worker.py --gate X --d 15 --p 0.06 --shots 100 --chunk 0 --out-dir results/sq_v2
+python3 sweeps/sq_gate_worker.py --gate Z --d 15 --p 0.06 --shots 100 --chunk 0 --out-dir results/sq_v2
+python3 sweeps/sq_gate_worker.py --gate X --d 15 --p 0.075 --shots 100 --chunk 0 --out-dir results/sq_v2
+python3 sweeps/sq_gate_worker.py --gate Z --d 15 --p 0.075 --shots 100 --chunk 0 --out-dir results/sq_v2
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 1 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 1 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 1 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 1 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 1 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/sq_gate_worker.py --gate X --d 15 --p 0.06 --shots 100 --chunk 1 --out-dir results/sq_v2
+python3 sweeps/sq_gate_worker.py --gate Z --d 15 --p 0.06 --shots 100 --chunk 1 --out-dir results/sq_v2
+python3 sweeps/sq_gate_worker.py --gate X --d 15 --p 0.075 --shots 100 --chunk 1 --out-dir results/sq_v2
+python3 sweeps/sq_gate_worker.py --gate Z --d 15 --p 0.075 --shots 100 --chunk 1 --out-dir results/sq_v2
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 2 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 2 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 2 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 2 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 2 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 3 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 3 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 3 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 3 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 3 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 4 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 4 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 4 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 4 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 4 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 5 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 5 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 5 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 5 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 5 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 6 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 6 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 6 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 6 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 6 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 7 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 7 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 7 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 7 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 7 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 8 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 8 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 8 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 8 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 8 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 9 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.04 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.045 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 9 --out-dir results/mem_1000_v2 --basis X
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.04 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.045 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.05 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.055 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.06 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.065 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.07 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.075 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.08 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.085 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.09 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.095 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/cnot_highstats_worker.py --d 15 --p 0.1 --shots 100 --chunk 9 --out-dir results/cnot_1000_v2
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind HH --axis XX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.04 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.045 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.05 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.055 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.06 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.065 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.07 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.075 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.08 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.085 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.09 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.095 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 11 --p 0.1 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.04 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.045 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.05 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.055 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.06 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.065 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.07 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.075 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.08 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.085 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.09 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.095 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis XZ --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/hbs_arch_worker.py --d 15 --p 0.1 --kind H --axis ZX --shots 100 --chunk 9 --out-dir results/hbs_arch_v2/chunks
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.04 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.045 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.05 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.055 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.06 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.065 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.07 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.075 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.08 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.085 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.09 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.095 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis Z
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 7 --p 0.1 --shots 100 --chunk 9 --out-dir results/hbs_ctrl_v2 --basis X
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 10 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 11 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 12 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 13 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 14 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 15 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 16 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 17 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 18 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.05 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0525 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.055 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0575 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.06 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0625 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.065 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0675 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.07 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0725 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.075 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0775 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.08 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0825 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.085 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0875 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.09 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0925 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.095 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.0975 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary
+python3 sweeps/memory_chunk_worker.py --d 15 --layers 10 --p 0.1 --shots 100 --chunk 19 --out-dir results/mem_nb_v2 --basis X --noiseless-boundary

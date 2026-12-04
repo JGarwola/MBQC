@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+
+# Backups and benchmark snapshots
+*.bak
+*_OLD.py
+*_old.py
+*_backup.py
+*.before_*
+*.bench_*
+*.benchmark_*
+
+# Transient SLURM job logs/outputs
+/logs/
+/smoke_f_defect_*.log
+/smoke_f_defect_*.err
+/test_cnot_p0_*.log
+/test_cnot_p0_*.err
+/validate_all_gates_xx_*.log
+/validate_all_gates_xx_*.err
+/verify_cnot_p0_patch_outer.log
+/verify_cnot_p0_patch.log
+
+# Kept on the author's machine, not published: session notes and the
+# paper's LaTeX source. Only the figure PDFs in paper/figures/ are tracked.
+/CLAUDE.md
+/paper/*
+!/paper/figures/
+# Draft captions and the in-figure text the figure scripts strip out
+/figures/scripts/CAPTIONS.md
+/figures/scripts/removed_text/

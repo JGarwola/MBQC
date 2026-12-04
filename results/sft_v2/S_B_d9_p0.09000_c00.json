@@ -1,0 +1,45 @@
+{
+ "case": "S_B",
+ "d": 9,
+ "sig_0": 0.09,
+ "in": "Z",
+ "out": "XX",
+ "shots": 1000,
+ "err_q0": 477,
+ "err_q1": 504,
+ "ok_joint": 256,
+ "ok_q0": 523,
+ "lattice": [
+  16,
+  11,
+  21
+ ],
+ "geometry": {
+  "base": [
+   12,
+   9
+  ],
+  "pad": [
+   2,
+   2
+  ],
+  "fresh_sep": 3,
+  "clear": 0.5,
+  "core_gap": 1,
+  "braid_clear": 1.5,
+  "braid_dz": 3,
+  "h1": 2,
+  "h2": 2,
+  "pre": 2,
+  "post": 1,
+  "slab_east": 2
+ },
+ "warnings": 1,
+ "elapsed_s": 125.50715589523315,
+ "chunk": 0,
+ "noise_type": "physical",
+ "noise_model": "v2",
+ "sampling": "correlated",
+ "code_hash": "616098e14029",
+ "max_rss_mb": 3873.1171875
+}

@@ -1,0 +1,33 @@
+{
+  "case": "mem",
+  "basis": "Z",
+  "d": 6,
+  "sig_0": 0.06,
+  "shots": 1000,
+  "s1": 16,
+  "s2": 10,
+  "n_layers": 31,
+  "pad": [
+    2,
+    3
+  ],
+  "top": 1,
+  "braid": {
+    "delta": 1.5,
+    "south_extra": 0,
+    "pre": 3,
+    "post": 4,
+    "width": 5
+  },
+  "n00": 1000,
+  "n01": 0,
+  "n10": 0,
+  "n11": 0,
+  "surface_flags": [],
+  "elapsed_s": 80.30198073387146,
+  "chunk": 0,
+  "noise_model": "v2",
+  "sampling": "correlated",
+  "code_hash": "ecb6bd82fc29",
+  "max_rss_mb": 5203.30859375
+}

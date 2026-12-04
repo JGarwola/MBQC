@@ -1,0 +1,12 @@
+g=1 k=0 X->X: p=0 errors 0/6, closure messages 0
+g=1 k=0 Z->Z: p=0 errors 0/6, closure messages 0
+g=1 k=1 X->X: p=0 errors 0/6, closure messages 0
+g=1 k=1 Z->Z: p=0 errors 0/6, closure messages 0
+g=1 k=2 X->X: p=0 errors 0/6, closure messages 0
+g=1 k=2 Z->Z: p=0 errors 0/6, closure messages 0
+g=3 k=0 X->X: p=0 errors 0/6, closure messages 0
+g=3 k=0 Z->Z: p=0 errors 0/6, closure messages 0
+g=3 k=1 X->X: p=0 errors 0/6, closure messages 0
+g=3 k=1 Z->Z: p=0 errors 0/6, closure messages 0
+g=3 k=2 X->X: p=0 errors 0/6, closure messages 0
+g=3 k=2 Z->Z: p=0 errors 0/6, closure messages 0

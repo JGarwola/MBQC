@@ -1,0 +1,13 @@
+{
+  "gate": "X",
+  "d": 15,
+  "sig_0": 0.075,
+  "shots": 100,
+  "n_layers": 3,
+  "n_ok": 100,
+  "elapsed_s": 10.417821645736694,
+  "chunk": 0,
+  "noise_model": "v2",
+  "sampling": "correlated",
+  "code_hash": "ccadbc90c7f4"
+}

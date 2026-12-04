@@ -1,0 +1,6 @@
+python3 diagnostics/ft/failure_map.py --basis Z --p 0.075 --shots 3000 --case cnot --d 9 --pad 2 2
+python3 diagnostics/ft/failure_map.py --basis Z --p 0.075 --shots 3000 --case cnot --d 9 --pad 4 4
+python3 diagnostics/ft/failure_map.py --basis Z --p 0.075 --shots 3000 --case mem --d 9 --pad 2 2
+python3 diagnostics/ft/failure_map.py --basis Z --p 0.075 --shots 3000 --case mem --d 9 --pad 4 4
+python3 diagnostics/ft/failure_map.py --basis Z --p 0.075 --shots 3000 --case cnot --d 12 --pad 2 1
+python3 diagnostics/ft/failure_map.py --basis Z --p 0.075 --shots 3000 --case cnot --d 12 --pad 4 3

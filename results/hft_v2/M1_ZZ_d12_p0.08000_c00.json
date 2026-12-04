@@ -1,0 +1,26 @@
+{
+ "case": "M1_ZZ",
+ "d": 12,
+ "sig_0": 0.08,
+ "in": "Z",
+ "out": "Z",
+ "shots": 1000,
+ "successes": 991,
+ "n_layers": 9,
+ "geometry": {
+  "fresh_sep": 4,
+  "clear": 1.5,
+  "core_gap": 2,
+  "pre": 3,
+  "gap": 2
+ },
+ "warnings": 0,
+ "surface_flags": [],
+ "elapsed_s": 16.340051651000977,
+ "chunk": 0,
+ "noise_type": "physical",
+ "noise_model": "v2",
+ "sampling": "correlated",
+ "code_hash": "c06a0ac83d59",
+ "max_rss_mb": 526.58984375
+}

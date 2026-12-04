@@ -1,0 +1,20 @@
+{
+ "case": "dB_arch",
+ "closure": "arch",
+ "s1": 12,
+ "s2": 6,
+ "sig_0": 0.09,
+ "chunk": 0,
+ "successes": 129,
+ "shots": 250,
+ "err_q0": 121,
+ "err_q1": 127,
+ "in": "Z",
+ "out": "XX",
+ "warnings": 1,
+ "elapsed_s": 53.95,
+ "noise_type": "physical",
+ "noise_model": "v2",
+ "sampling": "correlated",
+ "code_hash": "ccadbc90c7f4"
+}

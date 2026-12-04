@@ -1,0 +1,26 @@
+{
+ "case": "HH_XX",
+ "d": 6,
+ "sig_0": 0.045,
+ "in": "X",
+ "out": "X",
+ "shots": 1000,
+ "successes": 1000,
+ "n_layers": 11,
+ "geometry": {
+  "fresh_sep": 2,
+  "clear": 0.5,
+  "core_gap": 1,
+  "pre": 2,
+  "gap": 0
+ },
+ "warnings": 0,
+ "surface_flags": [],
+ "elapsed_s": 5.735779762268066,
+ "chunk": 0,
+ "noise_type": "physical",
+ "noise_model": "v2",
+ "sampling": "correlated",
+ "code_hash": "c06a0ac83d59",
+ "max_rss_mb": 221.86328125
+}

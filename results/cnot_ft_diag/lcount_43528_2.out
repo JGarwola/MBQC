@@ -1,0 +1,12 @@
+python3 diagnostics/ft/logical_count.py --case mem --basis Z --d 6 --p 0.075
+mem Z->Z d=6 sig=0.075 (16x10x31): 32271 edges, 0 hyperedges skipped, 0 check-free readout flips
+  q0: min weight 9, 2106 logicals, leading-order probability 1.310e-17
+    edge use over z: 0:0.49, 30:0.24, 31:0.24
+    edge use over x: 4:0.44, 5:0.56
+    edge use over y: 6:0.11, 7:0.22, 8:0.22, 9:0.22, 10:0.22
+    most likely logical: probability 6.314e-19, 9 flips (x, y, z, p): [(5.5, 10.0, 24.5, 0.0105), (5.5, 9.0, 24.5, 0.0124), (5.5, 8.0, 24.5, 0.0124), (5.5, 7.0, 24.5, 0.0067), (5.0, 6.5, 24.5, 0.0067), (4.5, 7.0, 24.5, 0.0054), (4.5, 8.0, 24.5, 0.0124), (4.5, 9.0, 24.5, 0.0124), (4.5, 10.0, 24.5, 0.0105)]
+  q1: min weight 9, 2106 logicals, leading-order probability 1.144e-17
+    edge use over z: 0:0.49, 30:0.24, 31:0.24
+    edge use over x: 10:0.44, 11:0.56
+    edge use over y: 6:0.11, 7:0.22, 8:0.22, 9:0.22, 10:0.22
+    most likely logical: probability 3.913e-19, 9 flips (x, y, z, p): [(10.5, 10.0, 26.5, 0.0105), (10.5, 9.0, 26.5, 0.0124), (10.5, 8.0, 26.5, 0.0124), (10.5, 7.0, 26.5, 0.0067), (11.0, 6.5, 26.5, 0.0054), (11.5, 7.0, 26.5, 0.0042), (11.5, 8.0, 26.5, 0.0124), (11.5, 9.0, 26.5, 0.0124), (11.5, 10.0, 26.5, 0.0105)]

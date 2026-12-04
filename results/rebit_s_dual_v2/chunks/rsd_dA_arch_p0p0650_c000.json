@@ -1,0 +1,20 @@
+{
+ "case": "dA_arch",
+ "closure": "arch",
+ "s1": 12,
+ "s2": 6,
+ "sig_0": 0.065,
+ "chunk": 0,
+ "successes": 238,
+ "shots": 250,
+ "err_q0": 8,
+ "err_q1": 4,
+ "in": "X",
+ "out": "ZX",
+ "warnings": 0,
+ "elapsed_s": 47.03,
+ "noise_type": "physical",
+ "noise_model": "v2",
+ "sampling": "correlated",
+ "code_hash": "ccadbc90c7f4"
+}

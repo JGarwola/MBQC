@@ -1,0 +1,18 @@
+{
+ "kind": "H",
+ "d": 6,
+ "sig_0": 0.085,
+ "axis": "ZX",
+ "in": "Z",
+ "out": "X",
+ "chunk": 1,
+ "successes": 404,
+ "shots": 500,
+ "warnings": 0,
+ "elapsed_s": 4.2,
+ "closure": "arch",
+ "noise_type": "physical",
+ "noise_model": "v2",
+ "sampling": "correlated",
+ "code_hash": "ccadbc90c7f4"
+}
